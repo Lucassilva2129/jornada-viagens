@@ -1,8 +1,6 @@
-/* Background
-Botoes
-Cores de texto */
 
 :root{
+
     --background-primary-color:#ffffff;
     --background-secundary-color:#F5F5F5;
     --background-tertiary-color:#000000;
@@ -12,6 +10,7 @@ Cores de texto */
 
     --text-primary-color:#222222;
     --text-secundary-color:#ffffff;
+
 }
 
 /* CSS RESET */
@@ -19,4 +18,8 @@ body, img, h1, p, fieldset, legend, label, input, select, textarea, button {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+h1{
+    color: var(--button-primary-color)
 }
